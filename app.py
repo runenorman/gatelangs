@@ -135,7 +135,7 @@ if valgt_gate:
         st.sidebar.warning(f"{valgt_gate}: Ingen kartdata funnet.")
 
 # --- KARTET ---
-m = folium.Map(location=st.session_state.center, zoom_start=st.session_state.zoom, tiles="cartodbpositron")
+m = folium.Map(location=st.session_state.center, zoom_start=st.session_state.zoom, tiles="OpenStreetMap")
 LocateControl(auto_start=False, strings={"title": "Hvor er jeg?"}).add_to(m)
 
 def farge_logikk(feature):
